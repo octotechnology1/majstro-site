@@ -1,0 +1,136 @@
+{
+  "title": "Majstro — cenová ponuka hlasom pre remeselníkov",
+  "desc": "Povedzte, čo treba urobiť, a máte cenovú ponuku. Majstro doplní ceny z vášho cenníka, pripraví faktúru a ukáže, kto ešte nezaplatil.",
+  "nav": [
+    "Ako to funguje",
+    "Čo vie",
+    "Pre firmy"
+  ],
+  "h1": [
+    "Povedzte prácu,",
+    "ponuka je hotová"
+  ],
+  "lead": "Majstro počúva, čo treba urobiť, doplní ceny z vášho cenníka a pripraví ponuku v jazyku klienta. Vy len skontrolujete a odošlete.",
+  "soon": "Pripravujeme pre iPhone a Android",
+  "cta": "Chcem vedieť o spustení",
+  "film_cta": "Pozrieť video",
+  "mail_subject": "Majstro — dajte mi vedieť o spustení",
+  "demo_h": "Hovoríte po svojom, klient dostane ponuku vo svojom jazyku",
+  "demo_p": "Ceny berie Majstro z vášho cenníka a sumy počíta samo. Pred uložením vidíte všetko, čo pochopilo.",
+  "say": "Poviete",
+  "speech": "Nová zákazka. Mária Kováčová, Nitra, Štúrova dvanásť. Vymeniť desať zásuviek, dvadsať metrov kábla a odviezť odpad. Prídem zajtra o deviatej.",
+  "gets": "Klient dostane",
+  "sample": "Mená a sumy v ukážke sú vymyslené.",
+  "langs": "Doklady po slovensky, česky, nemecky, anglicky, ukrajinsky a rusky.",
+  "flow_h": "Od prvého telefonátu po zaplatenú faktúru",
+  "flow": [
+    [
+      "estimate",
+      "Pred prácou",
+      [
+        "Ponuka hlasom alebo ručne",
+        "Výpočet plôch miestností",
+        "Zálohová faktúra",
+        "Termíny, kalendár a pripomienky"
+      ]
+    ],
+    [
+      "camera",
+      "Na stavbe",
+      [
+        "Fotky pred a po",
+        "Podpis klienta prstom",
+        "Preberací protokol",
+        "Výdavky na zákazku"
+      ]
+    ],
+    [
+      "invoice",
+      "Po práci",
+      [
+        "Faktúra z ponuky a dobropis",
+        "QR kód PAY by square",
+        "Platby po častiach",
+        "Podklady pre účtovníka"
+      ]
+    ]
+  ],
+  "screens": [
+    [
+      2,
+      "Ponuka s vašimi cenami"
+    ],
+    [
+      4,
+      "Všetky zákazky spolu"
+    ],
+    [
+      5,
+      "Návštevy na dnes a zajtra"
+    ],
+    [
+      3,
+      "Kto ešte nezaplatil"
+    ]
+  ],
+  "film_h": "Celý deň majstra za 70 sekúnd",
+  "trades_h": "Pre ľudí, ktorí pracujú rukami",
+  "trades": [
+    "Elektrikár",
+    "Inštalatér",
+    "Obkladač",
+    "Maliar",
+    "Stolár",
+    "Hodinový majster"
+  ],
+  "you_h": "Rozhodujete vy",
+  "you": [
+    [
+      "Nič neodíde samo",
+      "Klient dostane ponuku alebo faktúru, až keď ťuknete na odoslanie."
+    ],
+    [
+      "Údaje máte v telefóne",
+      "Klienti, zákazky a faktúry sú uložené u vás. Bez registrácie a bez reklám."
+    ],
+    [
+      "Funguje aj bez signálu",
+      "V pivnici aj na stavbe. Presnejšie spracovanie diktátu v cloude (AI) sa zapne iba s vaším súhlasom."
+    ]
+  ],
+  "pro_h": "Majstro Pro pre firmy",
+  "pro_p": "Kto kde pracuje, koľko hodín odrobil a čo je hotové. Vedúci vidí celý tím, pracovník svoj deň.",
+  "pro_note": "Vo vývoji, pre firmy približne od 2 do 10 ľudí.",
+  "pro_cta": "Napísať nám o firme",
+  "pro_subject": "Majstro Pro — moja firma",
+  "end_h": "Vy robte svoju prácu. Papiere nechajte na Majstro.",
+  "legal": "Majstro pomáha pripraviť doklady. Za ich správnosť zodpovedá ten, kto ich vystavuje.",
+  "write": "Napísať nám",
+  "doc": {
+    "lang": "de",
+    "code": "DE",
+    "title": "Angebot",
+    "client": "Mária Kováčová, Štúrova 12, Nitra",
+    "rows": [
+      [
+        "Steckdosen austauschen",
+        "10 Stk. × 15,00 €",
+        "150,00 €"
+      ],
+      [
+        "Kabel",
+        "20 m × 2,00 €",
+        "40,00 €"
+      ],
+      [
+        "Abfall entsorgen",
+        "1 × 30,00 €",
+        "30,00 €"
+      ]
+    ],
+    "total": [
+      "Gesamt",
+      "220,00 €"
+    ]
+  }
+}

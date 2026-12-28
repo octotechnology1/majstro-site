@@ -1,0 +1,136 @@
+{
+  "title": "Majstro — quotes by voice for tradespeople",
+  "desc": "Say what needs doing and get a quote. Majstro fills in prices from your price list, prepares the invoice and shows who still owes you.",
+  "nav": [
+    "How it works",
+    "What it does",
+    "For firms"
+  ],
+  "h1": [
+    "Say the job,",
+    "the quote is ready"
+  ],
+  "lead": "Majstro listens to what needs doing, fills in prices from your price list and prepares a quote in your client's language. You just check it and send.",
+  "soon": "Coming to iPhone and Android",
+  "cta": "Tell me when it's out",
+  "film_cta": "Watch the video",
+  "mail_subject": "Majstro — tell me when it's out",
+  "demo_h": "You speak your way, the client reads it in their language",
+  "demo_p": "Prices come from your own price list and Majstro does the sums. You see everything it understood before saving.",
+  "say": "You say",
+  "speech": "New job. Mária Kováčová, Nitra, Štúrova twelve. Replace ten sockets, twenty metres of cable and take away the rubbish. I'll come tomorrow at nine.",
+  "gets": "The client gets",
+  "sample": "Names and prices in this example are made up.",
+  "langs": "Documents in Slovak, Czech, German, English, Ukrainian and Russian.",
+  "flow_h": "From the first call to the paid invoice",
+  "flow": [
+    [
+      "estimate",
+      "Before the job",
+      [
+        "Quote by voice or by hand",
+        "Room area calculator",
+        "Advance invoice",
+        "Visits, calendar and reminders"
+      ]
+    ],
+    [
+      "camera",
+      "On site",
+      [
+        "Before and after photos",
+        "Client signs with a finger",
+        "Handover record",
+        "Expenses per job"
+      ]
+    ],
+    [
+      "invoice",
+      "After the job",
+      [
+        "Invoice from the quote, credit notes",
+        "PAY by square QR code (Slovakia)",
+        "Part payments",
+        "Export for your accountant"
+      ]
+    ]
+  ],
+  "screens": [
+    [
+      2,
+      "A quote with your prices"
+    ],
+    [
+      4,
+      "All jobs in one place"
+    ],
+    [
+      5,
+      "Today's and tomorrow's visits"
+    ],
+    [
+      3,
+      "Who still owes you"
+    ]
+  ],
+  "film_h": "",
+  "trades_h": "For people who work with their hands",
+  "trades": [
+    "Electrician",
+    "Plumber",
+    "Tiler",
+    "Painter",
+    "Carpenter",
+    "Handyman"
+  ],
+  "you_h": "You are in control",
+  "you": [
+    [
+      "Nothing sends itself",
+      "A client gets a quote or an invoice only when you tap to send it."
+    ],
+    [
+      "Your data stays on your phone",
+      "Clients, jobs and invoices are stored with you. No registration, no ads."
+    ],
+    [
+      "Works without signal",
+      "In a basement or on a building site. More accurate cloud understanding of notes (AI) is used only with your permission."
+    ]
+  ],
+  "pro_h": "Majstro Pro for firms",
+  "pro_p": "Who is working where, how many hours they did and what is finished. The manager sees the whole team, a worker sees their own day.",
+  "pro_note": "In development, for firms of about 2 to 10 people.",
+  "pro_cta": "Tell us about your firm",
+  "pro_subject": "Majstro Pro — my firm",
+  "end_h": "You do the work. Leave the paperwork to Majstro.",
+  "legal": "Invoices follow Slovak rules. Majstro helps you prepare documents; the person issuing them is responsible for their accuracy.",
+  "write": "Write to us",
+  "doc": {
+    "lang": "sk",
+    "code": "SK",
+    "title": "Cenová ponuka",
+    "client": "Mária Kováčová, Štúrova 12, Nitra",
+    "rows": [
+      [
+        "Výmena zásuviek",
+        "10 ks × 15,00 €",
+        "150,00 €"
+      ],
+      [
+        "Kábel",
+        "20 m × 2,00 €",
+        "40,00 €"
+      ],
+      [
+        "Odvoz odpadu",
+        "1 × 30,00 €",
+        "30,00 €"
+      ]
+    ],
+    "total": [
+      "Spolu",
+      "220,00 €"
+    ]
+  }
+}

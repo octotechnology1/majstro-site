@@ -1,0 +1,136 @@
+{
+  "title": "Majstro — Angebote per Sprache für Handwerker",
+  "desc": "Sagen Sie, was zu tun ist, und das Angebot steht. Majstro übernimmt Preise aus Ihrer Preisliste, erstellt die Rechnung und zeigt, wer noch nicht bezahlt hat.",
+  "nav": [
+    "So funktioniert es",
+    "Funktionen",
+    "Für Betriebe"
+  ],
+  "h1": [
+    "Arbeit ansagen,",
+    "Angebot fertig"
+  ],
+  "lead": "Majstro hört zu, was zu tun ist, übernimmt die Preise aus Ihrer Preisliste und erstellt ein Angebot in der Sprache des Kunden. Sie prüfen nur noch und senden es ab.",
+  "soon": "Bald für iPhone und Android",
+  "cta": "Zum Start benachrichtigen",
+  "film_cta": "Video ansehen",
+  "mail_subject": "Majstro — bitte zum Start benachrichtigen",
+  "demo_h": "Sie sprechen Ihre Sprache, der Kunde liest seine",
+  "demo_p": "Die Preise kommen aus Ihrer eigenen Preisliste, die Summen rechnet Majstro aus. Vor dem Speichern sehen Sie alles, was verstanden wurde.",
+  "say": "Sie sagen",
+  "speech": "Neuer Auftrag. Mária Kováčová, Nitra, Štúrova zwölf. Zehn Steckdosen austauschen, zwanzig Meter Kabel und den Abfall entsorgen. Ich komme morgen um neun.",
+  "gets": "Der Kunde bekommt",
+  "sample": "Namen und Beträge im Beispiel sind erfunden.",
+  "langs": "Dokumente auf Slowakisch, Tschechisch, Deutsch, Englisch, Ukrainisch und Russisch.",
+  "flow_h": "Vom ersten Anruf bis zur bezahlten Rechnung",
+  "flow": [
+    [
+      "estimate",
+      "Vor der Arbeit",
+      [
+        "Angebot per Sprache oder von Hand",
+        "Raumflächen berechnen",
+        "Anzahlungsrechnung",
+        "Termine, Kalender und Erinnerungen"
+      ]
+    ],
+    [
+      "camera",
+      "Vor Ort",
+      [
+        "Fotos vorher und nachher",
+        "Kunde unterschreibt mit dem Finger",
+        "Abnahmeprotokoll",
+        "Ausgaben pro Auftrag"
+      ]
+    ],
+    [
+      "invoice",
+      "Nach der Arbeit",
+      [
+        "Rechnung aus dem Angebot, Gutschrift",
+        "QR-Code PAY by square (Slowakei)",
+        "Teilzahlungen",
+        "Unterlagen für den Buchhalter"
+      ]
+    ]
+  ],
+  "screens": [
+    [
+      2,
+      "Angebot mit Ihren Preisen"
+    ],
+    [
+      4,
+      "Alle Aufträge an einem Ort"
+    ],
+    [
+      5,
+      "Termine heute und morgen"
+    ],
+    [
+      3,
+      "Wer noch nicht bezahlt hat"
+    ]
+  ],
+  "film_h": "",
+  "trades_h": "Für alle, die mit den Händen arbeiten",
+  "trades": [
+    "Elektriker",
+    "Installateur",
+    "Fliesenleger",
+    "Maler",
+    "Tischler",
+    "Allrounder"
+  ],
+  "you_h": "Sie entscheiden",
+  "you": [
+    [
+      "Nichts geht von allein raus",
+      "Der Kunde bekommt Angebot oder Rechnung erst, wenn Sie auf Senden tippen."
+    ],
+    [
+      "Ihre Daten bleiben auf dem Telefon",
+      "Kunden, Aufträge und Rechnungen sind bei Ihnen gespeichert. Ohne Registrierung, ohne Werbung."
+    ],
+    [
+      "Funktioniert ohne Netz",
+      "Im Keller und auf der Baustelle. Die genauere Auswertung in der Cloud (KI) läuft nur mit Ihrer Erlaubnis."
+    ]
+  ],
+  "pro_h": "Majstro Pro für Betriebe",
+  "pro_p": "Wer arbeitet wo, wie viele Stunden sind geleistet und was ist fertig. Der Chef sieht das ganze Team, der Mitarbeiter seinen Tag.",
+  "pro_note": "In Entwicklung, für Betriebe mit etwa 2 bis 10 Personen.",
+  "pro_cta": "Schreiben Sie uns",
+  "pro_subject": "Majstro Pro — mein Betrieb",
+  "end_h": "Sie machen Ihre Arbeit. Den Papierkram macht Majstro.",
+  "legal": "Rechnungen folgen slowakischen Regeln. Majstro hilft beim Erstellen von Dokumenten; für die Richtigkeit ist der Aussteller verantwortlich.",
+  "write": "Schreiben Sie uns",
+  "doc": {
+    "lang": "sk",
+    "code": "SK",
+    "title": "Cenová ponuka",
+    "client": "Mária Kováčová, Štúrova 12, Nitra",
+    "rows": [
+      [
+        "Výmena zásuviek",
+        "10 ks × 15,00 €",
+        "150,00 €"
+      ],
+      [
+        "Kábel",
+        "20 m × 2,00 €",
+        "40,00 €"
+      ],
+      [
+        "Odvoz odpadu",
+        "1 × 30,00 €",
+        "30,00 €"
+      ]
+    ],
+    "total": [
+      "Spolu",
+      "220,00 €"
+    ]
+  }
+}
