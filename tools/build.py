@@ -7,9 +7,11 @@
 """
 import html
 import json
+import time
 import urllib.parse
 from pathlib import Path
 
+VER = time.strftime("%Y%m%d%H%M")        # номер версии style.css против старого кэша
 SITE_URL = "https://majstro.octotechnology.dev/"        # поменять, если куплен свой домен (и файл CNAME)
 STUDIO_URL = "https://octotechnology.dev/"
 EMAIL = "octo.technology.dev@gmail.com"
@@ -88,7 +90,7 @@ def page(lang):
   <link rel="icon" href="{a}favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="{a}apple-touch-icon.png">
   <link rel="preload" href="{a}fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{r}style.css">
+  <link rel="stylesheet" href="{r}style.css?v={VER}">
 </head>
 <body>
   <div class="top" id="top">
@@ -150,7 +152,7 @@ def page(lang):
 def main():
     for l in LANGS:
         write(("" if l == MAIN else l + "/") + "index.html", page(l))
-    write("404.html", '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found — Majstro</title>'
+    write("404.html", '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found — Majstro</title><link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">'
           '<link rel="stylesheet" href="/style.css"></head><body class="lost"><img src="/assets/mark.webp" alt="" width="260" height="183"><h1>This page isn’t here</h1><a class="btn" href="/">Majstro home</a></body></html>\n')
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{url(l)}</loc></url>\n" for l in LANGS) + "</urlset>\n")
